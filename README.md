@@ -2,6 +2,8 @@
 
 A lightweight full-stack cloud storage and image gallery web application built with **Node.js**, **Express**, and **Amazon S3**. Users can upload, preview, download, and delete images, PDFs, and general files stored directly in an S3 bucket—using in-memory upload buffering and time-limited **presigned URLs** so files can be served securely from a private bucket without writing temporary files to server disk.
 
+![Cloud Image Gallery Preview](assets/gallery_preview.jpg)
+
 ## Architecture
 
 ```mermaid
